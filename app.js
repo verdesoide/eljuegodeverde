@@ -1,4 +1,4 @@
-/*let numeroSecreto = 0;
+let numeroSecreto = 0;
 let intentos = 0;
 let listaNumerosSorteados = [];
 let numeroMaximo = 100;
@@ -91,7 +91,7 @@ function reiniciarJuego() {
 }
 
 condicionesIniciales();
-*/
+
 
 
 
@@ -245,22 +245,90 @@ calcularTablaDeMultiplicar(numero);*/
 
 let listaGenerica = []; */
 
-//2 crea una lista de lenguajes
+/*2 crea una lista de lenguajes
 
 let lenguajesDeProgramacion = ['JavaScript','C','C++','Kotlin','Python'];
+
 
 //3 agregamos lenguajes.
 
 lenguajesDeProgramacion.push('Java','Ruby','GoLang');
 
+console.log(lenguajesDeProgramacion);
 
+
+//4 crea ua funcion 
 
 function lenguajesEnGeneral() {
+
     console.log(lenguajesDeProgramacion);
     return;
 }
+*/
+
+/*5 crea una funcion inverso
+
+function mostrarLenguajesInverso() {
+        console.log("Lenguajes en orden inverso:");
+    for (let i = lenguagesDeProgramacion.length - 1; i >= 0; i--) {
+    console.log(lenguagesDeProgramacion[i]);
+    }
+}
 
 
+//6 . Crea una función que calcule el promedio de los elementos en una lista de números.
+
+function calcularPromedio(listaNumeros) {
+    if (listaNumeros.length === 0) return 0;
+    let suma = listaNumeros.reduce((acum, valor) => acum + valor, 0);
+        return suma / listaNumeros.length;
+}
+
+7. Crea una función que muestre en la consola el número más grande y el número más pequeño en una lista.
+
+function mostrarMayorYMenor(listaNumeros) {
+        if (listaNumeros.length === 0) {
+    console.log("La lista está vacía.");
+    return;
+    }
+    let mayor = Math.max(...listaNumeros);
+    let menor = Math.min(...listaNumeros);
+        console.log("Número mayor:", mayor);
+        console.log("Número menor:", menor);
+}
+
+8. Crea una función que devuelva la suma de todos los elementos en una lista.
+
+function sumarElementos(listaNumeros) {
+    return listaNumeros.reduce((acum, valor) => acum + valor, 0);
+}
+
+9. Crea una función que devuelva la posición en la lista donde se encuentra un elemento pasado como parámetro, o -1 si no existe en la lista.
+
+function buscarPosicion(lista, elemento) {
+  return lista.indexOf(elemento); // Devuelve -1 si no lo encuentra
+}
+
+10. Crea una función que reciba dos listas de números del mismo tamaño y devuelva una nueva lista con la suma de los elementos uno a uno.
+
+function sumarListas(lista1, lista2) {
+    if (lista1.length !== lista2.length) {
+    return "Las listas deben tener el mismo tamaño.";
+    }
+    let resultado = [];
+    for (let i = 0; i < lista1.length; i++) {
+        resultado.push(lista1[i] + lista2[i]);
+    }
+    return resultado;
+}
+
+11. Crea una función que reciba una lista de números y devuelva una nueva lista con el cuadrado de cada número.
+
+function cuadrados(listaNumeros) {
+  return listaNumeros.map(numero => numero * numero);
+}
+
+*/
 
 
 
